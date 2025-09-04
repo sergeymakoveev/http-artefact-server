@@ -1,0 +1,16 @@
+{
+  "name": "http-artefact-server",
+  "version": "0.0.1",
+  "description": "HTTP-server for getting some artefacts",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [
+    "http",
+    "server",
+    "artefact"
+  ],
+  "author": "Sergey Makoveev <sergey@makoveev.info>",
+  "license": "ISC"
+}
